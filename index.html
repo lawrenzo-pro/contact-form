@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>,
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Contact Form</title>
+    </head>
+    <body>
+       <main class="viewport-wrapper">
+            <div id="success-toast" class="toast hidden" role="status" aria-live="polite">
+                <strong>Message Sent!</strong> Thanks for completing the form. We'll be in touch soon.
+            </div>
+
+             <div class="form-card">
+                 <h1>Contact Us</h1>
+        
+                <form id="contactForm" novalidate>
+            
+                    <div class="grid-2-col">
+                        <div class="input-group">
+                            <label for="firstName">First Name <span class="asterisk">*</span></label>
+                            <input type="text" id="firstName" name="firstName" aria-describedby="fn-error">
+                            <span id="fn-error" class="error-text hidden" aria-live="polite">This field is required</span>
+                        </div>
+                        <div class="input-group">
+                            <label for="lastName">Last Name <span class="asterisk">*</span></label>
+                            <input type="text" id="lastName" name="lastName" aria-describedby="ln-error">
+                            <span id="ln-error" class="error-text hidden" aria-live="polite">This field is required</span>
+                        </div>
+                    </div>
+
+                     <div class="input-group">
+                        <label for="email">Email Address <span class="asterisk">*</span></label>
+                        <input type="email" id="email" name="email" aria-describedby="email-error">
+                        <span id="email-error" class="error-text hidden" aria-live="polite">Please enter a valid email address</span>
+                     </div>
+
+                    <fieldset class="input-group" style="border: none; padding: 0;">
+                        <legend class="label-text">Query Type <span class="asterisk">*</span></legend>
+                        <div class="grid-2-col binary-options">
+                            <div class="radio-card">
+                                <input type="radio" id="general" name="queryType" value="general">
+                                <label for="general">General Enquiry</label>
+                            </div>
+                            <div class="radio-card">
+                                <input type="radio" id="support" name="queryType" value="support">
+                                <label for="support">Support Request</label>
+                            </div>
+                        </div>
+                        <span id="query-error" class="error-text hidden" aria-live="polite">Please select a query type</span>
+                    </fieldset>
+
+                    <div class="input-group">
+                        <label for="message">Message <span class="asterisk">*</span></label>
+                        <textarea id="message" name="message" rows="5" aria-describedby="msg-error"></textarea>
+                        <span id="msg-error" class="error-text hidden" aria-live="polite">This field is required</span>
+                    </div>
+
+                    <div class="checkbox-wrapper">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="consent" name="consent">
+                            <label for="consent">I consent to being contacted by the team <span class="asterisk">*</span></label>
+                        </div>
+                        <span id="consent-error" class="error-text hidden" aria-live="polite">To submit this form, please consent to being contacted</span>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </main>
+    </body>
+    <script src="script.js"></script>
+</html>

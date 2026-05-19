@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.viewport-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #e0f2f1;
+    padding: 20px;
+}
+.form-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px; 
+    margin-bottom: 20px;
+}
+.input-group {
+    display: flex;
+    flex-direction: column; 
+    gap: 8px;
+    margin-bottom: 20px;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+.radio-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+.submit-btn {
+    width: 100%;
+    background-color: #00796b; 
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #004d40;
+}
+
+.asterisk {
+    color: #00796b;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+input[type="radio"]:focus,
+input[type="checkbox"]:focus {
+    outline: 2px solid #00796b; 
+    border-color: #00796b;
+}
+
+.radio-card:hover { background-color: #e0f2f1; }
+fieldset legend { margin-bottom: 8px; }
+.label-text { font-size: 14px; }
+.error-border { border: 1px solid #d93025 !important; }
+.error-text { color: #d93025; font-size: 12px; margin-top: 4px; }
+.hidden { display: none; }
+.toast {
+    position: fixed;
+    top: 20px;
+    background-color: #2e3b32; /* Dark UI color */
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1000;
+    /* Basic animation configuration */
+    transition: opacity 0.3s ease-in-out;
+}
